@@ -1,0 +1,106 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "isl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "isl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c93ff3421b82bc9cf1e0652b5f94ee306c4511fe94733d66c15bd8344207496a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7cf7ebe6e7580e068d3fd72114ce7f47e2cb432f2ab9ae3ca3c6dc5144619315"
+        }
+      ],
+      "purl": "pkg:rpm/isl@0.27-1",
+      "type": "library",
+      "version": "0.27-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6d8babb59e7b672e8cb7870e874f3f7b813b6e00e6af3f8b04f7579965643d5c"
+        }
+      ],
+      "name": "isl-0.27.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://libisl.sourceforge.io/isl-0.27.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "isl-0.27.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "isl",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "isl"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c93ff3421b82bc9cf1e0652b5f94ee306c4511fe94733d66c15bd8344207496a"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7cf7ebe6e7580e068d3fd72114ce7f47e2cb432f2ab9ae3ca3c6dc5144619315"
+        }
+      ],
+      "purl": "pkg:rpm/isl@0.27-1",
+      "type": "library",
+      "version": "0.27-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

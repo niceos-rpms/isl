@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:isl:isl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "gmp-devel(x86-64)",
+      "isl(x86-64) == 0.27-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/isl@0.27-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7cf7ebe6e7580e068d3fd72114ce7f47e2cb432f2ab9ae3ca3c6dc5144619315",
+  "metadata_format": 2,
+  "package_dir": "isl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/isl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "isl-0.27.tar.xz",
+        "gost12": "8194b7f6f97a146ec22bebf78ee4e442b3c34bbeb9868db3bb5bf60b09cc3702",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "isl-0.27.tar.xz",
+        "remote_url": "https://libisl.sourceforge.io/isl-0.27.tar.xz",
+        "sha256": "6d8babb59e7b672e8cb7870e874f3f7b813b6e00e6af3f8b04f7579965643d5c",
+        "size": 2056436,
+        "token": "https://libisl.sourceforge.io/isl-0.27.tar.xz",
+        "wanted": "isl-0.27.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.27-1",
+    "gost12": "e02fe937154c9b1c424e67b79e3c59bcf6c20c81aad18b5ee975aa8135a86fb3",
+    "license": "MIT",
+    "name_tag": "isl",
+    "preprocessed_sha256": "484b3e72a9a097b9cfaff22220cb1a0c9f63361aaf2901e88615b6ae9153a84e",
+    "release": "1",
+    "sha256": "c93ff3421b82bc9cf1e0652b5f94ee306c4511fe94733d66c15bd8344207496a",
+    "summary": "A library for manipulating sets of integer numbers and polynomials",
+    "url": null,
+    "version": "0.27"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "libisl.sourceforge.io"
+    ]
+  }
+}
